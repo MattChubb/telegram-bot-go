@@ -1,6 +1,6 @@
 module github.com/MattChubb/telegram-bot-go
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/MattChubb/chatbrains v0.0.0-20210223214530-1e570967baef
@@ -13,5 +13,5 @@ require (
 	github.com/mb-14/gomarkov v0.0.0-20210216094942-a5b484cc0243 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
